@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Bebe Tech Services</title>
+    <!-- Tailwind CSS kugira ngo dushushanye website neza -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        /* CSS yongeweho kugira ngo amafoto yihinduranye (Carousel) yerekane neza */
+        .slide {
+            transition: opacity 1s ease-in-out;
+            opacity: 0;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .slide.active {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- 1. Header ifite background ya black transparent n'izina rya blue ryijimye ariko ripika -->
+    <header class="bg-black/95 backdrop-blur-md fixed w-full top-0 z-50 shadow-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex items-center gap-3">
+            
+            <!-- Logo y'ifoto yiburungushuye (Circle Image Placeholder) -->
+            <div class="w-10 h-10 md:w-12 md:h-12 rounded-full overflow-hidden border-2 border-blue-600 shadow-[0_0_15px_rgba(37,99,235,0.7)] flex-shrink-0 bg-gray-800">
+                <!-- Ushobora guhindura iyi 'src' ugashyiraho link y'ifoto ya logo yawe nyakuri -->
+                <img src="https://images.unsplash.com/photo-1614680376593-902f74ca0d41?auto=format&fit=crop&q=80&w=150" alt="Logo" class="w-full h-full object-cover">
+            </div>
+
+            <!-- Izina ryahawe ubururu bwijimye (blue-600) ariko rifite urumuri rupika (drop-shadow) -->
+            <h1 class="text-blue-600 text-xl md:text-2xl font-extrabold tracking-wider drop-shadow-[0_0_12px_rgba(37,99,235,0.8)]">ONLINE BEBE TECH SERVICES</h1>
+        </div>
+    </header>
+
+    <!-- Umwanya wo kwirinda ko header ihisha ibintu biri munsi -->
+    <div class="h-[68px]"></div>
+
+    <!-- 2. Division irimo Bootstrap icons na Modern Search bar -->
+    <div class="bg-white shadow-sm border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-4">
+            <!-- Home Icon -->
+            <a href="#" class="text-gray-600 hover:text-blue-600 text-xl transition"><i class="bi bi-house-door-fill"></i></a>
+            
+            <!-- Modern Search Bar (Background black, Input white) -->
+            <div class="flex-1 max-w-md relative bg-black p-1.5 rounded-full flex items-center shadow-inner">
+                <input type="text" placeholder="Shakisha ibicuruzwa cg service..." class="w-full bg-white text-black font-medium rounded-full py-2 pl-4 pr-10 focus:outline-none focus:ring-2 focus:ring-blue-600 transition">
+                <button class="absolute right-4 text-black hover:text-blue-600 transition">
+                    <i class="bi bi-search font-bold"></i>
+                </button>
+            </div>
+
+            <!-- Other Icons ndetse na Menu Icon yagarujwe iburyo -->
+            <div class="flex items-center gap-4 sm:gap-6 text-xl text-gray-600">
+                <a href="#" class="hover:text-blue-600 transition relative">
+                    <i class="bi bi-bell"></i>
+                    <span class="absolute -top-1 -right-2 bg-red-500 text-white text-[10px] rounded-full h-4 w-4 flex items-center justify-center">3</span>
+                </a>
+                <a href="#" class="hover:text-green-500 transition"><i class="bi bi-whatsapp"></i></a>
+                <!-- Menu Icon ihora igaragara iburyo -->
+                <button class="hover:text-blue-600 transition text-2xl text-black ml-2"><i class="bi bi-list"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Division ngufi y'amafoto yihinduranya n'amagambo y'icyatsi -->
+    <div class="relative w-full h-48 md:h-64 bg-gray-900 overflow-hidden">
+        <!-- Amafoto -->
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1000" class="slide active" alt="Tech Service 1">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=1000" class="slide" alt="Tech Service 2">
+        <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&q=80&w=1000" class="slide" alt="Tech Service 3">
+        
+        <!-- Kamwe mu gakingirizo ka background kugira ngo amagambo agaragare neza -->
+        <div class="absolute inset-0 bg-black/40"></div>
+
+        <!-- Amagambo ahoramo -->
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none z-10">
+            <h2 class="text-green-500 font-extrabold text-2xl md:text-4xl tracking-widest text-center drop-shadow-lg bg-black/30 px-6 py-2 rounded-lg">
+                WELCOME ON OUR SERVICES
+            </h2>
+        </div>
+    </div>
+
+    <!-- 4. Navigation Bar yo munsi igaragara nka black yaba hovered ikaba blue -->
+    <nav class="bg-white shadow-md sticky top-[68px] z-40">
+        <div class="max-w-7xl mx-auto px-4">
+            <ul class="flex overflow-x-auto gap-6 md:justify-center py-4 font-semibold text-black whitespace-nowrap">
+                <li><a href="#home" class="hover:text-blue-600 transition duration-300">Home</a></li>
+                <li><a href="# Products" class="hover:text-blue-600 transition duration-300">Products</a></li>
+                <li><a href="#services" class="hover:text-blue-600 transition duration-300">Our services</a></li>
+                <li><a href="#about us" class="hover:text-blue-600 transition duration-300">Abou us</a></li>
+                <li><a href="#Contact us" class="hover:text-blue-600 transition duration-300">Contact us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-7xl mx-auto px-4 py-8 space-y-16">
+
+        <!-- PRODUCTS SECTION -->
+        <section id="products">
+            <h3 class="text-2xl font-bold mb-6 border-b-2 border-blue-500 inline-block pb-2">Our Products</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Product 1 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden border border-gray-100 p-4">
+                    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&q=80&w=500" alt="Laptop" class="w-full h-40 object-cover rounded-lg mb-4">
+                    <h4 class="font-bold text-lg">Laptops & Computers</h4>
+                    <div class="flex justify-between items-center mt-4 mb-3">
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-md font-medium transition shadow">Buy</button>
+                        <button class="bg-gray-200 hover:bg-gray-300 text-gray-800 px-5 py-2 rounded-md font-medium transition">View</button>
+                    </div>
+                    <p class="text-xs text-gray-500 border-t pt-2">New and refurbished high-quality devices with one year warranty.</p>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden border border-gray-100 p-4">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&q=80&w=500" alt="Phone" class="w-full h-40 object-cover rounded-lg mb-4">
+                    <h4 class="font-bold text-lg">Smartphones</h4>
+                    <div class="flex justify-between items-center mt-4 mb-3">
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-md font-medium transition shadow">Buy</button>
+                        <button class="bg-gray-200 hover:bg-gray-300 text-gray-800 px-5 py-2 rounded-md font-medium transition">View</button>
+                    </div>
+                    <p class="text-xs text-gray-500 border-t pt-2">Modern smartphones including iPhones, Samsung, and more.</p>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden border border-gray-100 p-4">
+                    <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&q=80&w=500" alt="Accessories" class="w-full h-40 object-cover rounded-lg mb-4">
+                    <h4 class="font-bold text-lg">Tech Accessories</h4>
+                    <div class="flex justify-between items-center mt-4 mb-3">
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-md font-medium transition shadow">Buy</button>
+                        <button class="bg-gray-200 hover:bg-gray-300 text-gray-800 px-5 py-2 rounded-md font-medium transition">View</button>
+                    </div>
+                    <p class="text-xs text-gray-500 border-t pt-2">Headphones, chargers, flash disks, and computer peripherals.</p>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden border border-gray-100 p-4">
+                    <img src="https://images.unsplash.com/photo-1558089687-f282ffcbc126?auto=format&fit=crop&q=80&w=500" alt="Networking" class="w-full h-40 object-cover rounded-lg mb-4">
+                    <h4 class="font-bold text-lg">Network Devices</h4>
+                    <div class="flex justify-between items-center mt-4 mb-3">
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-md font-medium transition shadow">Buy</button>
+                        <button class="bg-gray-200 hover:bg-gray-300 text-gray-800 px-5 py-2 rounded-md font-medium transition">View</button>
+                    </div>
+                    <p class="text-xs text-gray-500 border-t pt-2">Routers, switches, cables, and internet infrastructure.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- OUR SERVICES SECTION -->
+        <section id="services">
+            <h3 class="text-2xl font-bold mb-6 border-b-2 border-blue-500 inline-block pb-2">Our Services</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                <!-- Service 1: Irembo -->
+                <div class="bg-white rounded-xl shadow-md hover:shadow-lg transition overflow-hidden border border-gray-100 p-4">
+                    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=500" alt="Irembo Services" class="w-full h-32 object-cover rounded-lg mb-4">
+                    <h4 class="font-bold text-md text-gray-800">Irembo Services</h4>
+                    <div class="flex justify-between items-center mt-3 mb-2">
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-1.5 rounded-md text-sm font-medium transition shadow">Request</button>
+                        <button class="bg-gray-200 hover:bg-gray-300 text-gray-800 px-4 py-1.5 rounded-md text-sm font-medium transition">View</button>
+                    </div>
+                    <p class="text-[11px] text-gray-500 border-t pt-2">Government e-services including certificates, driving licenses, and more.</p>
+                </div>
+
+                <!-- Service 2: Movies -->
+                <div class="bg-white rounded-xl shadow-md hover:shadow-lg transition overflow-hidden border border-gray-100 p-4">
+                    <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&q=80&w=500" alt="Movies" class="w-full h-32 object-cover rounded-lg mb-4">
+                    <h4 class="font-bold text-md text-gray-800">Movies & Series</h4>
+                    <div class="flex justify-between items-center mt-3 mb-2">
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-1.5 rounded-md text-sm font-medium transition shadow">Request</button>
+                        <button class="bg-gray-200 hover:bg-gray-300 text-gray-800 px-4 py-1.5 rounded-md text-sm font-medium transition">View</button>
+                    </div>
+                    <p class="text-[11px] text-gray-500 border-t pt-2">Get the latest HD movies, series, documentaries, and entertainment.</p>
+                </div>
+
+                <!-- Service 3: Photography -->
+                <div class="bg-white rounded-xl shadow-md hover:shadow-lg transition overflow-hidden border border-gray-100 p-4">
+                    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=500" alt="Photography" class="w-full h-32 object-cover rounded-lg mb-4">
+                    <h4 class="font-bold text-md text-gray-800">Photography</h4>
+                    <div class="flex justify-between items-center mt-3 mb-2">
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-1.5 rounded-md text-sm font-medium transition shadow">Request</button>
+                        <button class="bg-gray-200 hover:bg-gray-300 text-gray-800 px-4 py-1.5 rounded-md text-sm font-medium transition">View</button>
+                    </div>
+                    <p class="text-[11px] text-gray-500 border-t pt-2">Professional photo shoots and video coverage for your special events.</p>
+                </div>
+
+                <!-- Service 4: Electronics Repair -->
+                <div class="bg-white rounded-xl shadow-md hover:shadow-lg transition overflow-hidden border border-gray-100 p-4">
+                    <img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&q=80&w=500" alt="Repair" class="w-full h-32 object-cover rounded-lg mb-4">
+                    <h4 class="font-bold text-md text-gray-800">Electronics Repair</h4>
+                    <div class="flex justify-between items-center mt-3 mb-2">
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-1.5 rounded-md text-sm font-medium transition shadow">Request</button>
+                        <button class="bg-gray-200 hover:bg-gray-300 text-gray-800 px-4 py-1.5 rounded-md text-sm font-medium transition">View</button>
+                    </div>
+                    <p class="text-[11px] text-gray-500 border-t pt-2">Expert repair for laptops, phones, TVs, and other electronic devices.</p>
+                </div>
+
+                <!-- Service 5: Sales -->
+                <div class="bg-white rounded-xl shadow-md hover:shadow-lg transition overflow-hidden border border-gray-100 p-4">
+                    <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&q=80&w=500" alt="Sales" class="w-full h-32 object-cover rounded-lg mb-4">
+                    <h4 class="font-bold text-md text-gray-800">Sales & Retail</h4>
+                    <div class="flex justify-between items-center mt-3 mb-2">
+                        <button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-1.5 rounded-md text-sm font-medium transition shadow">Request</button>
+                        <button class="bg-gray-200 hover:bg-gray-300 text-gray-800 px-4 py-1.5 rounded-md text-sm font-medium transition">View</button>
+                    </div>
+                    <p class="text-[11px] text-gray-500 border-t pt-2">Buy high-quality electronics, accessories, and parts at best prices.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Akantu ka GPS (Map) kari iburyo gato munguni -->
+        <div id="location" class="flex justify-end mt-8">
+            <div class="w-64 h-48 border-4 border-white shadow-xl rounded-lg overflow-hidden relative group">
+                <!-- Agakarita ka Google Maps -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15949.986381014582!2d30.0543632!3d-1.9547167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dca4258ed8e797%3A0xf32231db72d424b4!2sKigali%2C%20Rwanda!5e0!3m2!1sen!2sus!4v1698242409543!5m2!1sen!2sus" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+                <div class="absolute bottom-0 left-0 w-full bg-blue-600/90 text-white text-xs text-center py-1 font-semibold pointer-events-none">
+                    <i class="bi bi-geo-alt-fill"></i> Naho Wadusanga
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- 6. Footer irimo Contact us n'aho wadusanga -->
+    <footer class="bg-gray-900 text-white pt-6 pb-4 border-t-4 border-blue-500">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-6 mb-4">
+            <!-- Brand -->
+            <div>
+                <h2 class="text-blue-400 text-lg font-bold mb-2"><i class="bi bi-laptop"></i> ONLINE BEBE TECH</h2>
+                <p class="text-gray-400 text-xs leading-relaxed">Turangwa no guha abakiriya bacu serivisi zinoze kandi zihuse mu bijyanye n'ikoranabuhanga.</p>
+            </div>
+            
+            <!-- Contact us info -->
+            <div>
+                <h3 class="text-base font-bold mb-2">Contact Details</h3>
+                <ul class="text-gray-400 text-xs space-y-1.5">
+                    <li><i class="bi bi-telephone-fill text-blue-500 mr-2"></i> +250 788 000 000</li>
+                    <li><i class="bi bi-envelope-fill text-blue-500 mr-2"></i> info@onlinebebetech.rw</li>
+                    <li><i class="bi bi-whatsapp text-green-500 mr-2"></i> +250 788 000 000</li>
+                </ul>
+            </div>
+
+            <!-- Location info -->
+            <div>
+                <h3 class="text-base font-bold mb-2">Our Location</h3>
+                <ul class="text-gray-400 text-xs space-y-1.5">
+                    <li><i class="bi bi-geo-alt-fill text-red-500 mr-2"></i> Kigali, Rwanda</li>
+                    <li><i class="bi bi-building text-blue-500 mr-2"></i> Nyarugenge, KN 4 Ave</li>
+                    <li><i class="bi bi-clock-fill text-blue-500 mr-2"></i> Mon-Sat: 8:00 AM - 6:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center text-gray-500 text-[10px] border-t border-gray-800 pt-3 mt-2">
+            &copy; 2026 Online Bebe Tech Services. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- JavaScript kugira ngo amafoto yo hejuru yihinduranye -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.slide');
+            let currentSlide = 0;
+
+            function nextSlide() {
+                slides[currentSlide].classList.remove('active');
+                currentSlide = (currentSlide + 1) % slides.length;
+                slides[currentSlide].classList.add('active');
+            }
+
+            setInterval(nextSlide, 3500);
+        });
+    </script>
+</body>
+</html>
